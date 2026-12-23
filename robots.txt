@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jadentrig.github.io/av-deck-balcony-repair/sitemap.xml
